@@ -15,9 +15,6 @@ body {
     color: #292929;
 }
 
-
-
-
 .header {
     width: 100%;
     background: white;
@@ -48,9 +45,6 @@ body {
     font-size: 40px;
 }
 
-
-
-
 .search {
     flex: 1;
     height: 42px;
@@ -79,9 +73,6 @@ body {
     font-size: 13px;
 }
 
-
-
-
 .header-icons {
     display: flex;
     align-items: center;
@@ -105,9 +96,6 @@ body {
     transform: translateY(-2px);
 }
 
-
-
-
 .filter {
     min-height: 48px;
     display: flex;
@@ -127,9 +115,6 @@ body {
 .filter a:hover {
     color: #999;
 }
-
-
-
 
 .skiingman {
     display: flex;
@@ -199,16 +184,12 @@ body {
     font-style: italic;
 }
 
-
-
-
 .features {
     display: flex;
     margin-top: 32px;
     max-width: 680px;
     border-top: 1px solid #d5d5d5;
     padding-top: 25px;
-   
 }
 
 .feature {
@@ -244,9 +225,6 @@ body {
     line-height: 1.5;
     color: #888;
 }
-
-
-
 
 .skiingman-buttons {
     display: flex;
@@ -285,9 +263,6 @@ body {
 .button span {
     margin-left: 8px;
 }
-
-
-
 
 .skiingman-image {
     width: 60%;
@@ -344,8 +319,6 @@ body {
     font-weight: bold;
     letter-spacing: 1px;
 }
-
-
 
 .categories {
     padding: 55px 4%;
@@ -441,9 +414,6 @@ body {
     color: #eee;
 }
 
-
-
-
 .bottom-banner {
     margin: 20px 4% 55px;
     padding: 40px;
@@ -469,8 +439,133 @@ body {
     margin-top: 12px;
 }
 
+.contact-section {
+    padding: 70px 4%;
+    background-color: white;
+}
 
+.contact-heading {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
 
+.contact-heading .small-title {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.contact-heading h2 {
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.contact-heading > p:last-child {
+    color: #777;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contact-form {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #f1f1f1;
+    border-radius: 13px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #292929;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #292929;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input,
+.form-group select {
+    height: 50px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #333;
+    background-color: #fafafa;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-note {
+    color: #888;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.form-button {
+    margin-top: 20px;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background-color: #222;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-button:hover {
+    background-color: #555;
+    transform: translateY(-2px);
+    font-size: 20px;
+}
+
+.form-button span {
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+.form-privacy {
+    margin-top: 20px;
+    color: #888;
+    font-size: 20px;
+}
 
 .footer {
     background-color: #222;
@@ -497,9 +592,6 @@ body {
     margin-top: 25px;
     font-size: 15px;
 }
-
-
-
 
 @media (max-width: 768px) {
 
@@ -622,10 +714,32 @@ body {
     .bottom-banner h2 {
         font-size: 22px;
     }
+
+    .contact-section {
+        padding: 45px 4%;
+    }
+
+    .contact-heading h2 {
+        font-size: 29px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .form-button {
+        width: 100%;
+    }
 }
-
-
-
 
 @media (max-width: 420px) {
 
