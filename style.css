@@ -1,24 +1,31 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: white;
-    color: #333;
+    background-color: #fff;
+    color: #292929;
 }
+
+
 
 
 .header {
     width: 100%;
-    background-color: white;
-    border-bottom: 1px solid #eeeeee;
+    background: white;
+    border-bottom: 1px solid #ededed;
 }
 
 .header-top {
-    height: 75px;
+    min-height: 78px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -29,27 +36,29 @@ body {
 .logo {
     display: flex;
     align-items: center;
-    gap: 7px;
     text-decoration: none;
     color: #222;
-    font-size: 14px;
+    font-size: 18px;
     font-weight: bold;
     line-height: 15px;
+    flex-shrink: 0;
 }
 
 .logo-icon {
-    font-size: 32px;
+    font-size: 40px;
 }
+
+
 
 
 .search {
     flex: 1;
-    height: 40px;
-    background-color: #f1f1f1;
+    height: 42px;
+    background-color: #f2f2f2;
     border-radius: 30px;
     display: flex;
     align-items: center;
-    padding: 0 16px;
+    padding: 0 18px;
     gap: 10px;
     transition: 0.3s;
 }
@@ -71,16 +80,23 @@ body {
 }
 
 
+
+
 .header-icons {
     display: flex;
     align-items: center;
-    gap: 23px;
+    justify-content: center;
+    gap: 25px;
+    flex-shrink: 0;
 }
 
 .header-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-decoration: none;
-    color: black;
-    font-size: 25px;
+    color: #222;
+    font-size: 21px;
     transition: 0.3s;
 }
 
@@ -90,18 +106,20 @@ body {
 }
 
 
+
+
 .filter {
-    height: 45px;
+    min-height: 48px;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 35px;
+    gap: 38px;
 }
 
 .filter a {
     text-decoration: none;
     color: #333;
-    font-size: 13px;
+    font-size: 18px;
     font-weight: 600;
     transition: 0.3s;
 }
@@ -111,61 +129,92 @@ body {
 }
 
 
+
+
 .skiingman {
     display: flex;
-    gap: 12px;
+    gap: 15px;
     padding: 15px 2%;
-    min-height: 500px;
+    align-items: stretch;
 }
 
 .skiingman-content {
     width: 40%;
     background-color: #f1f1f1;
     border-radius: 13px;
-    padding: 28px;
+    padding: 34px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
+}
+
+.skiingman-text {
+    width: 100%;
+}
+
+.top-label {
+    display: inline-block;
+    width: fit-content;
+    background-color: #222;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
 }
 
 .small-title {
-    font-size: 11px;
+    font-size: 16px;
     letter-spacing: 2px;
     color: #777;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
 }
 
 .skiingman-text h1 {
-    font-size: 52px;
-    font-weight: 500;
-    line-height: 1.05;
+    font-size: clamp(38px, 3.3vw, 54px);
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -1.8px;
     margin-bottom: 20px;
+    color: #222;
+}
+
+.skiingman-text h1 span {
+    color: #777;
 }
 
 .description {
-    font-size: 14px;
+    font-size: 18px;
     color: #555;
-    line-height: 1.7;
-    max-width: 420px;
+    line-height: 1.8;
+    max-width: 430px;
 }
 
 .extra-text {
-    font-size: 12px;
-    color: #888;
-    margin-top: 20px;
+    font-size: 16px;
+    color: #777;
+    margin-top: 16px;
+    font-style: italic;
 }
+
+
 
 
 .features {
     display: flex;
-    margin-top: 40px;
+    margin-top: 32px;
     max-width: 680px;
+    border-top: 1px solid #d5d5d5;
+    padding-top: 25px;
+   
 }
 
 .feature {
     flex: 1;
     text-align: center;
-    padding: 0 15px;
+    padding: 0 12px;
     border-right: 1px solid #ccc;
 }
 
@@ -179,28 +228,31 @@ body {
 
 .feature-icon {
     display: block;
-    font-size: 36px;
+    font-size: 31px;
     margin-bottom: 12px;
     color: #333;
 }
 
 .feature h3 {
-    font-size: 17px;
-    margin-bottom: 10px;
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
 }
 
 .feature p {
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.5;
     color: #888;
-    margin: 0;
 }
+
+
 
 
 .skiingman-buttons {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
+    margin-top: 28px;
 }
 
 .button {
@@ -209,26 +261,43 @@ body {
     color: #222;
     border: 1px solid #333;
     border-radius: 25px;
-    padding: 12px 22px;
-    font-size: 13px;
+    padding: 13px 22px;
+    font-size: 16px;
+    font-weight: 600;
     transition: 0.3s;
+}
+
+.button.primary {
+    background-color: #222;
+    color: white;
+}
+
+.button.primary:hover {
+    background-color: #555;
+    border-color: #555;
+}
+
+.button.secondary:hover {
+    background-color: #222;
+    color: white;
 }
 
 .button span {
     margin-left: 8px;
 }
 
-.button:hover {
-    background-color: #222;
-    color: white;
-}
+
 
 
 .skiingman-image {
     width: 60%;
+    min-width: 0;
+    min-height: 550px;
+    height: 800px;
     position: relative;
     overflow: hidden;
     border-radius: 13px;
+    flex-shrink: 0;
 }
 
 .skiingman-image img {
@@ -236,7 +305,7 @@ body {
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: 0.5s;
+    transition: 0.6s;
 }
 
 .skiingman-image:hover img {
@@ -252,15 +321,30 @@ body {
 }
 
 .image-text p {
-    font-size: 11px;
+    font-size: 14px;
     letter-spacing: 2px;
     margin-bottom: 8px;
+    font-weight: bold;
 }
 
 .image-text h2 {
-    font-size: 30px;
+    font-size: 32px;
     font-weight: 500;
 }
+
+.image-sticker {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background: white;
+    color: #222;
+    padding: 12px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
 
 
 .categories {
@@ -270,8 +354,8 @@ body {
 .section-heading {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    margin-bottom: 25px;
+    align-items: flex-end;
+    margin-bottom: 28px;
 }
 
 .section-heading .small-title {
@@ -279,18 +363,23 @@ body {
 }
 
 .section-heading h2 {
-    font-size: 28px;
-    font-weight: 500;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.7px;
 }
 
 .view-all {
     color: #333;
-    font-size: 13px;
+    font-size: 16px;
     text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
 }
 
 .view-all:hover {
     color: #999;
+    border-color: #999;
 }
 
 .category-container {
@@ -299,8 +388,9 @@ body {
 }
 
 .category-card {
-    width: 33.33%;
-    height: 300px;
+    flex: 1;
+    min-width: 0;
+    height: 340px;
     position: relative;
     overflow: hidden;
     border-radius: 12px;
@@ -312,6 +402,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
     transition: 0.5s;
 }
 
@@ -325,22 +416,37 @@ body {
     left: 0;
     width: 100%;
     padding: 25px;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.category-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.92);
+    color: #222;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
 }
 
 .category-info h3 {
-    font-size: 22px;
+    font-size: 25px;
     margin-bottom: 7px;
 }
 
 .category-info p {
-    font-size: 13px;
+    font-size: 15px;
+    color: #eee;
 }
+
+
 
 
 .bottom-banner {
     margin: 20px 4% 55px;
-    padding: 35px;
+    padding: 40px;
     background-color: #f1f1f1;
     border-radius: 12px;
     display: flex;
@@ -353,42 +459,52 @@ body {
 }
 
 .bottom-banner h2 {
-    font-size: 25px;
-    font-weight: 500;
+    font-size: 29px;
+    font-weight: 600;
 }
+
+.bottom-banner p:last-child {
+    color: #777;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+
 
 
 .footer {
     background-color: #222;
     color: white;
     text-align: center;
-    padding: 35px 15px;
+    padding: 40px 15px;
 }
 
 .footer-logo {
     color: white;
     text-decoration: none;
-    font-size: 18px;
+    font-size: 20px;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 .footer p {
-    font-size: 12px;
+    font-size: 20px;
     color: #aaa;
     margin-top: 12px;
 }
 
 .footer .copyright {
     margin-top: 25px;
-    font-size: 11px;
+    font-size: 15px;
 }
+
+
 
 
 @media (max-width: 768px) {
 
     .header-top {
-        height: 65px;
+        min-height: 65px;
         gap: 12px;
         padding: 0 3%;
     }
@@ -403,6 +519,7 @@ body {
 
     .search {
         height: 35px;
+        padding: 0 10px;
     }
 
     .search input {
@@ -410,11 +527,11 @@ body {
     }
 
     .header-icons {
-        gap: 10px;
+        gap: 12px;
     }
 
     .header-icons a {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .filter {
@@ -431,6 +548,7 @@ body {
 
     .skiingman {
         flex-direction: column;
+        padding: 12px 3%;
     }
 
     .skiingman-content,
@@ -439,20 +557,41 @@ body {
     }
 
     .skiingman-content {
-        min-height: 350px;
-        padding: 23px;
-    }
-
-    .skiingman-image {
-        height: 300px;
+        padding: 25px;
     }
 
     .skiingman-text h1 {
-        font-size: 40px;
+        font-size: 42px;
+    }
+
+    .skiingman-image {
+        height: 500px;
+        min-height: 500px;
     }
 
     .image-text h2 {
-        font-size: 24px;
+        font-size: 25px;
+    }
+
+    .features {
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+    .feature {
+        padding: 0 5px;
+    }
+
+    .feature-icon {
+        font-size: 27px;
+    }
+
+    .feature h3 {
+        font-size: 12px;
+    }
+
+    .feature p {
+        font-size: 10px;
     }
 
     .categories {
@@ -460,7 +599,7 @@ body {
     }
 
     .section-heading h2 {
-        font-size: 22px;
+        font-size: 23px;
     }
 
     .category-container {
@@ -469,7 +608,8 @@ body {
 
     .category-card {
         width: 100%;
-        height: 250px;
+        flex: auto;
+        height: 260px;
     }
 
     .bottom-banner {
@@ -480,28 +620,44 @@ body {
     }
 
     .bottom-banner h2 {
-        font-size: 21px;
+        font-size: 22px;
+    }
+}
+
+
+
+
+@media (max-width: 420px) {
+
+    .header-top {
+        gap: 8px;
     }
 
-    .features {
-        gap: 10px;
-        margin-top: 30px;
+    .header-icons {
+        gap: 9px;
     }
 
-    .feature {
-        padding: 0 5px;
+    .header-icons a {
+        font-size: 16px;
     }
 
-    .feature-icon {
-        font-size: 28px;
+    .skiingman-text h1 {
+        font-size: 36px;
     }
 
-    .feature h3 {
-        font-size: 13px;
+    .top-label {
+        font-size: 9px;
     }
 
-    .feature p {
-        font-size: 11px;
+    .skiingman-buttons {
+        flex-direction: column;
     }
 
+    .skiingman-buttons .button {
+        text-align: center;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
 }

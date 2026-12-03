@@ -1,6 +1,4 @@
 
-/* ZAKLADNE NASTAVENIA */
-
 * {
     margin: 0;
     padding: 0;
@@ -12,10 +10,13 @@ body {
     background-color: #f4f6f8;
     color: #222;
     text-align: center;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 
-/* HEADER */
 
 header {
     color: black;
@@ -23,44 +24,50 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-shrink: 0;
 }
 
 header a {
     color: black;
     text-decoration: none;
+    font-size: 20px;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 7px;
     text-decoration: none;
     color: #222;
-    font-size: 14px;
+    font-size: 18px;
     font-weight: bold;
     line-height: 15px;
+    text-align: left;
 }
 
 .logo-icon {
-    font-size: 32px;
+    font-size: 35px;
 }
 
 
-/* NADPISY */
+#main,
+.category {
+    flex: 1;
+}
 
 h1 {
     text-align: center;
     margin-top: 45px;
+    font-size: 40px;
 }
 
 .subtitle {
     text-align: center;
     margin-top: 17px;
     margin-bottom: 35px;
+    font-size: 25px;
 }
 
 
-/* PRODUKTY */
 
 .products {
     display: flex;
@@ -72,7 +79,7 @@ h1 {
 
 .product {
     background-color: white;
-    width: 270px;
+    width: 600px;
     padding: 15px;
     border-radius: 10px;
     text-align: center;
@@ -89,7 +96,7 @@ h1 {
 
 .product img {
     width: 100%;
-    height: 200px;
+    height: 350px;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -98,15 +105,15 @@ h1 {
     color: #102b40;
     margin-top: 15px;
     margin-bottom: 12px;
+    font-size: 25px;
 }
 
 .product p {
-    font-size: 14px;
+    font-size: 20px;
     line-height: 1.4;
 }
 
 
-/* CENY */
 
 .price {
     font-size: 18px;
@@ -116,7 +123,6 @@ h1 {
 }
 
 
-/* PREPINANIE KATEGORII */
 
 .category {
     display: none;
@@ -132,7 +138,6 @@ body:has(.category:target) #main {
 }
 
 
-/* TLACIDLO SPAT */
 
 .back-button {
     display: inline-block;
@@ -143,6 +148,7 @@ body:has(.category:target) #main {
     border-radius: 5px;
     text-decoration: none;
     transition: 0.3s;
+    font-size: 20px;
 }
 
 .back-button:hover {
@@ -150,17 +156,40 @@ body:has(.category:target) #main {
 }
 
 
-/* FOOTER */
-
-footer {
-    color: black;
+footer,
+.footer {
+    background-color: #222222;
+    color: white;
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    width: 100%;
+    margin-top: auto;
+    padding: 25px 15px 12px;
+    flex-shrink: 0;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #bdbdbd;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.footer .copyright {
+    font-size: 15px;
+    margin-top: 18px;
+    color: #999999;
 }
 
 
-/* MOBILNA VERZIA */
 
 @media (max-width: 600px) {
 
@@ -185,8 +214,10 @@ footer {
         height: 190px;
     }
 
-    footer {
-        margin-top: 50px;
+    footer,
+    .footer {
+        padding: 25px 15px 12px;
     }
 
+    
 }
