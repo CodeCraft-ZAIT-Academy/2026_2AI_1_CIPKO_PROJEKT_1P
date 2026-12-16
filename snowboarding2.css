@@ -1,3 +1,4 @@
+/* reset */
 * {
     margin: 0;
     padding: 0;
@@ -9,14 +10,12 @@ body {
     background-color: #f4f6f8;
     color: #111111;
     text-align: center;
-
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-
-
+/* ========== HEADER ========== */
 header {
     display: flex;
     justify-content: space-between;
@@ -46,8 +45,7 @@ header a:last-child {
     font-weight: bold;
 }
 
-
-
+/* ========== HLAVNY OBSAH ========== */
 #main,
 .category {
     flex: 1;
@@ -64,8 +62,7 @@ h1 {
     font-size: 25px;
 }
 
-
-
+/* produkty */
 .products {
     display: flex;
     justify-content: center;
@@ -110,8 +107,6 @@ h1 {
     margin-bottom: 13px;
 }
 
-
-
 .price {
     font-size: 19px !important;
     font-weight: bold;
@@ -119,7 +114,7 @@ h1 {
     margin-top: 14px;
 }
 
-
+/* ========== PREPINANIE KATEGORII ========== */
 .category {
     display: none;
     min-height: 400px;
@@ -133,8 +128,7 @@ body:has(.category:target) #main {
     display: none;
 }
 
-
-
+/* tlacidlo spat */
 .back-button {
     display: inline-block;
     padding: 11px 22px;
@@ -152,8 +146,7 @@ body:has(.category:target) #main {
     background-color: #345574;
 }
 
-
-
+/* ========== FOOTER ========== */
 footer,
 .footer {
     background-color: #222222;
@@ -187,8 +180,7 @@ footer,
     color: #999999;
 }
 
-
-
+/* ========== RESPONZIVITA ========== */
 @media (max-width: 600px) {
 
     header {
@@ -223,6 +215,4 @@ footer,
     .footer {
         padding: 25px 15px 12px;
     }
-
-
 }
