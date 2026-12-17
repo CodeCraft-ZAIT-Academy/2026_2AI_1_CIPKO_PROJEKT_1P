@@ -1,3 +1,4 @@
+/* reset */
 * {
     margin: 0;
     padding: 0;
@@ -9,14 +10,12 @@ body {
     background-color: #f4f6f8;
     color: #222;
     text-align: center;
-
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-
-
+/* ========== HEADER ========== */
 header {
     color: black;
     padding: 20px 50px;
@@ -47,7 +46,7 @@ header a {
     font-size: 35px;
 }
 
-
+/* ========== HLAVNY OBSAH ========== */
 #main,
 .category {
     flex: 1;
@@ -66,8 +65,7 @@ h1 {
     font-size: 25px;
 }
 
-
-
+/* produkty */
 .products {
     display: flex;
     justify-content: center;
@@ -112,8 +110,6 @@ h1 {
     line-height: 1.4;
 }
 
-
-
 .price {
     font-size: 18px;
     font-weight: bold;
@@ -121,8 +117,8 @@ h1 {
     margin-top: 15px;
 }
 
-
-
+/* ========== PREPINANIE KATEGORII ========== */
+/* ked kliknem na #jackets / #pants / #accessories, skryje sa #main a ukaze sa dana kategoria */
 .category {
     display: none;
     min-height: 400px;
@@ -136,8 +132,7 @@ body:has(.category:target) #main {
     display: none;
 }
 
-
-
+/* tlacidlo spat */
 .back-button {
     display: inline-block;
     background-color: #102b40;
@@ -154,7 +149,7 @@ body:has(.category:target) #main {
     background-color: #345574;
 }
 
-
+/* ========== FOOTER ========== */
 footer,
 .footer {
     background-color: #222222;
@@ -188,8 +183,7 @@ footer,
     color: #999999;
 }
 
-
-
+/* ========== RESPONZIVITA ========== */
 @media (max-width: 600px) {
 
     header {
@@ -217,6 +211,4 @@ footer,
     .footer {
         padding: 25px 15px 12px;
     }
-
-
 }

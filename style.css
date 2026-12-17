@@ -1,4 +1,4 @@
-
+/* reset */
 * {
     margin: 0;
     padding: 0;
@@ -15,6 +15,7 @@ body {
     color: #292929;
 }
 
+/* ========== HEADER ========== */
 .header {
     width: 100%;
     background: white;
@@ -45,6 +46,7 @@ body {
     font-size: 40px;
 }
 
+/* vyhladavanie */
 .search {
     flex: 1;
     height: 42px;
@@ -73,6 +75,7 @@ body {
     font-size: 13px;
 }
 
+/* ikony */
 .header-icons {
     display: flex;
     align-items: center;
@@ -96,6 +99,7 @@ body {
     transform: translateY(-2px);
 }
 
+/* navigacia */
 .filter {
     min-height: 48px;
     display: flex;
@@ -116,6 +120,7 @@ body {
     color: #999;
 }
 
+/* ========== HLAVNY BANNER ========== */
 .skiingman {
     display: flex;
     gap: 15px;
@@ -184,6 +189,7 @@ body {
     font-style: italic;
 }
 
+/* 3 boxiky */
 .features {
     display: flex;
     margin-top: 32px;
@@ -255,15 +261,11 @@ body {
     border-color: #555;
 }
 
-.button.secondary:hover {
-    background-color: #222;
-    color: white;
-}
-
 .button span {
     margin-left: 8px;
 }
 
+/* obrazok vpravo */
 .skiingman-image {
     width: 60%;
     min-width: 0;
@@ -320,6 +322,7 @@ body {
     letter-spacing: 1px;
 }
 
+/* ========== KATEGORIE ========== */
 .categories {
     padding: 55px 4%;
 }
@@ -414,6 +417,7 @@ body {
     color: #eee;
 }
 
+/* ========== SPODNY BANNER ========== */
 .bottom-banner {
     margin: 20px 4% 55px;
     padding: 40px;
@@ -439,6 +443,7 @@ body {
     margin-top: 12px;
 }
 
+/* ========== KONTAKT ========== */
 .contact-section {
     padding: 70px 4%;
     background-color: white;
@@ -553,12 +558,10 @@ body {
 .form-button:hover {
     background-color: #555;
     transform: translateY(-2px);
-    font-size: 20px;
 }
 
 .form-button span {
     margin-left: 10px;
-    font-size: 20px;
 }
 
 .form-privacy {
@@ -567,6 +570,7 @@ body {
     font-size: 20px;
 }
 
+/* ========== FOOTER ========== */
 .footer {
     background-color: #222;
     color: white;
@@ -593,6 +597,7 @@ body {
     font-size: 15px;
 }
 
+/* ========== RESPONZIVITA ========== */
 @media (max-width: 768px) {
 
     .header-top {
