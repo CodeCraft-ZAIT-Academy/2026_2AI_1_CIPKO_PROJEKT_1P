@@ -1,0 +1,782 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    color: #292929;
+}
+
+/* ========== HEADER ========== */
+.header {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid #ededed;
+}
+
+.header-top {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #222;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 15px;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    font-size: 40px;
+}
+
+/* vyhladavanie */
+.search {
+    flex: 1;
+    height: 42px;
+    background-color: #f2f2f2;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.search:focus-within {
+    background-color: #e9e9e9;
+}
+
+.search span {
+    font-size: 23px;
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+/* ikony */
+.header-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-shrink: 0;
+}
+
+.header-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #222;
+    font-size: 21px;
+    transition: 0.3s;
+}
+
+.header-icons a:hover {
+    color: #888;
+    transform: translateY(-2px);
+}
+
+/* navigacia */
+.filter {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 38px;
+}
+
+.filter a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.filter a:hover {
+    color: #999;
+}
+
+/* ========== HLAVNY BANNER ========== */
+.skiingman {
+    display: flex;
+    gap: 15px;
+    padding: 15px 2%;
+    align-items: stretch;
+}
+
+.skiingman-content {
+    width: 40%;
+    background-color: #f1f1f1;
+    border-radius: 13px;
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.skiingman-text {
+    width: 100%;
+}
+
+.top-label {
+    display: inline-block;
+    width: fit-content;
+    background-color: #222;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+.small-title {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.skiingman-text h1 {
+    font-size: clamp(38px, 3.3vw, 54px);
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -1.8px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.skiingman-text h1 span {
+    color: #777;
+}
+
+.description {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    max-width: 430px;
+}
+
+.extra-text {
+    font-size: 16px;
+    color: #777;
+    margin-top: 16px;
+    font-style: italic;
+}
+
+/* 3 boxiky */
+.features {
+    display: flex;
+    margin-top: 32px;
+    max-width: 680px;
+    border-top: 1px solid #d5d5d5;
+    padding-top: 25px;
+}
+
+.feature {
+    flex: 1;
+    text-align: center;
+    padding: 0 12px;
+    border-right: 1px solid #ccc;
+}
+
+.feature:first-child {
+    padding-left: 0;
+}
+
+.feature:last-child {
+    border-right: none;
+}
+
+.feature-icon {
+    display: block;
+    font-size: 31px;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.feature h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.feature p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #888;
+}
+
+.skiingman-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    color: #222;
+    border: 1px solid #333;
+    border-radius: 25px;
+    padding: 13px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button.primary {
+    background-color: #222;
+    color: white;
+}
+
+.button.primary:hover {
+    background-color: #555;
+    border-color: #555;
+}
+
+.button span {
+    margin-left: 8px;
+}
+
+/* obrazok vpravo */
+.skiingman-image {
+    width: 60%;
+    min-width: 0;
+    min-height: 550px;
+    height: 800px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 13px;
+    flex-shrink: 0;
+}
+
+.skiingman-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.6s;
+}
+
+.skiingman-image:hover img {
+    transform: scale(1.03);
+}
+
+.image-text {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: white;
+    text-shadow: 0 2px 8px #333;
+}
+
+.image-text p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.image-text h2 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.image-sticker {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background: white;
+    color: #222;
+    padding: 12px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ========== KATEGORIE ========== */
+.categories {
+    padding: 55px 4%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 28px;
+}
+
+.section-heading .small-title {
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.7px;
+}
+
+.view-all {
+    color: #333;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.view-all:hover {
+    color: #999;
+    border-color: #999;
+}
+
+.category-container {
+    display: flex;
+    gap: 18px;
+}
+
+.category-card {
+    flex: 1;
+    min-width: 0;
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.06);
+}
+
+.category-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.category-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.92);
+    color: #222;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.category-info h3 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.category-info p {
+    font-size: 15px;
+    color: #eee;
+}
+
+/* ========== SPODNY BANNER ========== */
+.bottom-banner {
+    margin: 20px 4% 55px;
+    padding: 40px;
+    background-color: #f1f1f1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom-banner .small-title {
+    margin-bottom: 10px;
+}
+
+.bottom-banner h2 {
+    font-size: 29px;
+    font-weight: 600;
+}
+
+.bottom-banner p:last-child {
+    color: #777;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+/* ========== KONTAKT ========== */
+.contact-section {
+    padding: 70px 4%;
+    background-color: white;
+}
+
+.contact-heading {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.contact-heading .small-title {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.contact-heading h2 {
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.contact-heading > p:last-child {
+    color: #777;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contact-form {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #f1f1f1;
+    border-radius: 13px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #292929;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #292929;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input,
+.form-group select {
+    height: 50px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #333;
+    background-color: #fafafa;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-note {
+    color: #888;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.form-button {
+    margin-top: 20px;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background-color: #222;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-button:hover {
+    background-color: #555;
+    transform: translateY(-2px);
+}
+
+.form-button span {
+    margin-left: 10px;
+}
+
+.form-privacy {
+    margin-top: 20px;
+    color: #888;
+    font-size: 20px;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.footer-logo {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.footer p {
+    font-size: 20px;
+    color: #aaa;
+    margin-top: 12px;
+}
+
+.footer .copyright {
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+/* ========== RESPONZIVITA ========== */
+@media (max-width: 768px) {
+
+    .header-top {
+        min-height: 65px;
+        gap: 12px;
+        padding: 0 3%;
+    }
+
+    .logo {
+        font-size: 11px;
+    }
+
+    .logo-icon {
+        font-size: 24px;
+    }
+
+    .search {
+        height: 35px;
+        padding: 0 10px;
+    }
+
+    .search input {
+        font-size: 11px;
+    }
+
+    .header-icons {
+        gap: 12px;
+    }
+
+    .header-icons a {
+        font-size: 18px;
+    }
+
+    .filter {
+        gap: 20px;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding: 0 15px;
+    }
+
+    .filter a {
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    .skiingman {
+        flex-direction: column;
+        padding: 12px 3%;
+    }
+
+    .skiingman-content,
+    .skiingman-image {
+        width: 100%;
+    }
+
+    .skiingman-content {
+        padding: 25px;
+    }
+
+    .skiingman-text h1 {
+        font-size: 42px;
+    }
+
+    .skiingman-image {
+        height: 500px;
+        min-height: 500px;
+    }
+
+    .image-text h2 {
+        font-size: 25px;
+    }
+
+    .features {
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+    .feature {
+        padding: 0 5px;
+    }
+
+    .feature-icon {
+        font-size: 27px;
+    }
+
+    .feature h3 {
+        font-size: 12px;
+    }
+
+    .feature p {
+        font-size: 10px;
+    }
+
+    .categories {
+        padding: 35px 4%;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .category-container {
+        flex-direction: column;
+    }
+
+    .category-card {
+        width: 100%;
+        flex: auto;
+        height: 260px;
+    }
+
+    .bottom-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .bottom-banner h2 {
+        font-size: 22px;
+    }
+
+    .contact-section {
+        padding: 45px 4%;
+    }
+
+    .contact-heading h2 {
+        font-size: 29px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .form-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .header-top {
+        gap: 8px;
+    }
+
+    .header-icons {
+        gap: 9px;
+    }
+
+    .header-icons a {
+        font-size: 16px;
+    }
+
+    .skiingman-text h1 {
+        font-size: 36px;
+    }
+
+    .top-label {
+        font-size: 9px;
+    }
+
+    .skiingman-buttons {
+        flex-direction: column;
+    }
+
+    .skiingman-buttons .button {
+        text-align: center;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+}
